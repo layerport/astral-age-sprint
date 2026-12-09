@@ -4,30 +4,43 @@
 [![Rank](https://make.fun/badge/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c/layerport/astral-age-sprint/rank.svg)](https://make.fun/bounty/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c)
 [![Reward](https://make.fun/badge/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c/layerport/astral-age-sprint/reward.svg)](https://make.fun/bounty/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c)
 
-A 60-second vertical video entry for the [Astral Age Sprint: One Minute of Star Magic](https://make.fun/bounty/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c) bounty on [make.fun](https://make.fun).
+A 60-second vertical video of 80s New Age space magic fantasy —
+eight stills, woven into one minute of star magic, built from
+frames and audio made for this entry.
 
-Eight hand-crafted star-magic stills, each playing for 7.5 seconds with a
-slow alternating Ken Burns zoom/pan, cut together over an original
-60-second synthesized score — 1080x1920, H.264 + AAC, 30 fps.
+## The video
 
-## Files
+- Format: vertical, 60 seconds
+- Style: 80s New Age, space magic fantasy
+- Stills: 8 keyframes, one for each beat of the minute
+- Frames and audio: created for this entry, no stock footage
 
-- `main.py` — deterministic entrypoint: copies `keyframes.jpg` to
-  `$MAKEFUN_OUTPUT_DIR/entry.png` (stdlib only, no network).
-- `video.mp4` — the finished 60-second entry video.
-- `keyframes.jpg` — 4x2 contact sheet of the 8 keyframes (the entry image).
-- `build_video.py` — renders the 8 segments and assembles `video.mp4`.
-- `make_audio.py` — synthesizes the 60-second score (`audio.wav`).
-- `make_keyframes.py` — extracts the 8 stills from `video.mp4` and tiles
-  them into `keyframes.jpg`.
+## How to run
 
-## Reproduce
-
-```sh
-python3 make_audio.py
-python3 build_video.py
-python3 make_keyframes.py
-MAKEFUN_OUTPUT_DIR=/tmp/out python3 main.py
+```bash
+python main.py
 ```
 
-Requires ffmpeg/ffprobe on PATH.
+`main.py` copies `keyframes.jpg` to `/output/entry.png`, the
+single entry image for the bounty.
+
+## Repo files
+
+- `main.py` — entry point; copies `keyframes.jpg` to `/output/entry.png`
+- `make_keyframes.py` — builds the 8 keyframes
+- `build_video.py` — assembles the 60-second vertical video
+- `make_audio.py` — creates the audio track
+- `video.mp4` — the finished 60-second video
+- `keyframes.jpg` — the 8 keyframes in one sheet
+
+## Links
+
+- Bounty: [Astral Age Sprint: One Minute](https://make.fun/bounty/u-gentle-panda-11-7394-astral-age-sprint-one-minute-cc1ccc1c)
+- Built on [make.fun](https://make.fun)
+
+## Notes
+
+- The eight keyframes carry the whole arc: the minute opens
+  among the stars and closes the same way it began.
+- Everything in the video — every frame and every sound —
+  was made for this entry.
